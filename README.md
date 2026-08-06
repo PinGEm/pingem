@@ -2,30 +2,20 @@
 #
 # ₊✩‧₊˚౨ৎ˚₊✩‧₊ Howdy Hey! I'm Marcus Ureta ૮ ˶ᵔ ᵕ ᵔ˶ ა
 
-### An Experienced Grade 12 Programming Student from CIIT SHS Inc. Specializing in Game, Software, and Web Development ‎ ‎ ‎ ‎ ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
+### Computer Science - Software Technology Student at De La Salle University, Specializing in Game, Software, and Web Development ‎ ‎ ‎ ‎ ⊹₊˚‧︵‿₊୨ᰔ୧₊‿︵‧˚₊⊹
 ![Visitor](https://visitor-badge.laobi.icu/badge?page_id=PinGEm.pingem)
 <hr>
 <h3 align="left">About Me!</h3>
 
 - 🔭 I'm currently working on **a 2D platformer game titled "Marshmallow Boy"!**
 
-- 🌱 I'm currently learning **Qt**
-
-- 📫 Reach me at my email: **marcus.ureta@ciit.edu.ph**
+- 📫 Reach me at my email: **marcustimothy.ureta@gmail.com**
 
 - ⚡ Fun Fact: **umm teehee ^-^ <3**
 
 - 👨‍💻 All of my projects are available at my **[Portfolio](https://marcusureta-portfolio.vercel.app)**
 
 - 📄 Know about my experiences in my **[Resume](https://drive.google.com/file/d/16PH1t1b-K5e_RYNDl7FPXmyilB8h-AO_/view)**
-<hr>
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://github.com/PinGEm" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="PinGEm" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/marcus-ureta" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="marcus-ureta" height="30" width="40" /></a>
-<a href="https://fb.com/macky.ureta" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="macky.ureta" height="30" width="40" /></a>
-<a href="https://instagram.com/marcus__uretaah" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="marcus__uretaah" height="30" width="40" /></a>
-</p>
 <hr>
 <h3 align="left">Languages and Tools:</h3>
 <ul>
